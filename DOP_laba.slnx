@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DOP_laba/DOP_laba.vcxproj" Id="ba16865c-66ce-43a8-abc4-5dcc4e74a68b" />
+</Solution>
